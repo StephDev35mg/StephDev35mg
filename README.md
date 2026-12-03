@@ -1,161 +1,188 @@
-<!DOCTYPE html>
-<html lang="fr">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Stéphanot GOSINARY · Frontend / Full-Stack</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Space+Mono:wght@700&display=swap">
-<style>
-:root{
-  --bg:#fff4d6;--card:#ffffff;--ink:#000000;--line:#000000;--shadow:#000000;
-  --yellow:#ffde59;--pink:#ff90e8;--violet:#a388ee;--green:#23a094;--red:#ff6b6b;--blue:#6bb8ff;
-  --on-accent:#000000;
-  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
-}
-@media (prefers-color-scheme:dark){
-  :root:not([data-theme="light"]){--bg:#15131a;--card:#23202b;--ink:#ffffff;--line:#ffffff;--shadow:#ffffff;}
-}
-:root[data-theme="dark"]{--bg:#15131a;--card:#23202b;--ink:#ffffff;--line:#ffffff;--shadow:#ffffff;}
-html{scroll-padding-top:env(safe-area-inset-top,0px)}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:"Space Grotesk",Arial,Helvetica,sans-serif;font-weight:500;line-height:1.5;
-  background-image:radial-gradient(var(--line) 1.2px,transparent 1.2px);background-size:22px 22px;background-position:0 0}
-.wrap{max-width:1000px;margin:0 auto;padding:24px 16px 56px}
-a{color:inherit}
-.box{background:var(--card);border:4px solid var(--line);box-shadow:8px 8px 0 var(--shadow);padding:20px}
-.tag{display:inline-block;border:3px solid var(--line);padding:4px 12px;font-family:"Space Mono",Courier New,monospace;font-weight:700;text-transform:uppercase;font-size:.8rem;color:var(--on-accent);box-shadow:4px 4px 0 var(--shadow)}
-.y{background:var(--yellow)}.p{background:var(--pink)}.v{background:var(--violet)}.g{background:var(--green)}.r{background:var(--red)}.b{background:var(--blue)}
-h1{font-size:clamp(2rem,7vw,4rem);line-height:1;margin:12px 0;text-transform:uppercase;font-weight:700;letter-spacing:-1px}
-h1 span{background:var(--yellow);color:var(--on-accent);padding:0 8px;border:4px solid var(--line);display:inline-block;transform:rotate(-1.5deg);box-shadow:6px 6px 0 var(--shadow)}
-h2{font-size:1.6rem;text-transform:uppercase;margin:0 0 16px;display:inline-block;background:var(--pink);color:var(--on-accent);border:4px solid var(--line);padding:2px 14px;box-shadow:6px 6px 0 var(--shadow);font-weight:700}
-section{margin-top:44px}
-.hero{display:grid;grid-template-columns:140px 1fr;gap:24px;align-items:center;background:var(--violet);color:var(--on-accent)}
-.avatar{width:140px;height:140px;background:var(--yellow);border:4px solid var(--line);box-shadow:6px 6px 0 var(--shadow);display:grid;place-items:center;font-size:3.2rem;font-weight:700;color:var(--on-accent);transform:rotate(3deg)}
-.row{display:flex;flex-wrap:wrap;gap:12px;margin-top:12px}
-.btn{display:inline-block;text-decoration:none;font-weight:700;text-transform:uppercase;padding:10px 18px;border:4px solid var(--line);box-shadow:6px 6px 0 var(--shadow);color:var(--on-accent);transition:transform .08s,box-shadow .08s}
-.btn:hover{transform:translate(6px,6px);box-shadow:0 0 0 var(--shadow)}
-.quote{background:var(--yellow);color:var(--on-accent);font-size:1.2rem;font-weight:700}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:20px}
-.stat{text-align:center;color:var(--on-accent);border:4px solid var(--line);box-shadow:8px 8px 0 var(--shadow);padding:16px}
-.stat b{display:block;font-size:3rem;line-height:1;font-weight:700}
-.stat small{font-family:"Space Mono",Courier New,monospace;font-weight:700;text-transform:uppercase;font-size:.75rem}
-.stack h3{margin:18px 0 8px;text-transform:uppercase;font-size:1rem}
-.projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px}
-.proj{color:var(--on-accent);display:flex;flex-direction:column;gap:10px}
-.proj .row{margin-top:auto;padding-top:6px}
-.proj .btn{padding:6px 12px;font-size:.85rem;box-shadow:4px 4px 0 var(--shadow)}
-.proj .btn:hover{transform:translate(4px,4px);box-shadow:0 0 0 var(--shadow)}
-.proj h3{margin:0;text-transform:uppercase;font-size:1.15rem;word-break:break-word}
-.proj p{margin:0}
-.cta{background:var(--green);color:var(--on-accent);text-align:center}
-.cta h2{background:var(--yellow)}
-footer{margin-top:36px;text-align:center;font-family:"Space Mono",Courier New,monospace;font-size:.8rem}
-@media (max-width:640px){
-  .hero{grid-template-columns:1fr;text-align:left}
-  .avatar{width:110px;height:110px;font-size:2.4rem}
-}
-</style>
-</head>
-<body>
-<div class="wrap">
+<div align="center">
 
-  <header class="box hero">
-    <div class="avatar">SG</div>
-    <div>
-      <span class="tag y">Building in public</span>
-      <h1><span>Stéphanot</span><br>Gosinary N.</h1>
-      <p><b>Frontend / Full-Stack Engineer</b> · Tanambao, Madagascar · École Nationale d’Informatique</p>
-      <div class="row">
-        <a class="btn y" href="https://github.com/stephdev35mg">GitHub</a>
-        <a class="btn p" href="http://stephgosinary.vercel.app/">Website</a>
-      </div>
-    </div>
-  </header>
+<img src="https://avatars.githubusercontent.com/u/210004790?u=0695cecac3ee7cb5913a552616e69b4b34dd02e6&v=4" width="180" alt="Avatar GitHub de Stéphanot" />
 
-  <section>
-    <div class="box quote">« CODE FOR PASSION » — Je construis des interfaces nettes, des API solides et des apps mobiles qui marchent. J’apprends le DevOps et je partage mon travail en public.</div>
-  </section>
+# ⚡ GOSINARY NOMENJANAHARY STÉPHANOT ⚡
 
-  <section class="stack">
-    <h2>Stack</h2>
-    <div class="box">
-      <h3>Langages</h3>
-      <div class="row"><span class="tag y">TypeScript</span><span class="tag p">JavaScript</span><span class="tag v">Dart</span><span class="tag g">CSS</span><span class="tag r">HTML</span></div>
-      <h3>Frameworks</h3>
-      <div class="row"><span class="tag r">NestJS</span><span class="tag y">React Native</span><span class="tag v">Expo</span></div>
-      <h3>DevOps &amp; Cloud</h3>
-      <div class="row"><span class="tag g">DevOps</span><span class="tag p">GCP</span><span class="tag b">Vercel</span></div>
-    </div>
-  </section>
+![Role](https://img.shields.io/badge/FULL_STACK_JS_DEVELOPER-FFDE59?style=for-the-badge&labelColor=000000)
+![UI/UX](https://img.shields.io/badge/UI%2FUX_DESIGNER-FF90E8?style=for-the-badge&labelColor=000000)
+![Public](https://img.shields.io/badge/BUILDING_IN_PUBLIC-23A094?style=for-the-badge&labelColor=000000)
 
-  <section>
-    <h2>Preuves</h2>
-    <div class="stats">
-      <div class="stat y"><b>9</b><small>Repos</small></div>
-      <div class="stat p"><b>1</b><small>Star</small></div>
-      <div class="stat v"><b>78</b><small>Contributions</small></div>
-      <div class="stat g"><b>4</b><small>Followers</small></div>
-      <div class="stat r"><b>21</b><small>Jours actifs</small></div>
-    </div>
-  </section>
+**📍 TANAMBAO, MADAGASCAR** &nbsp;|&nbsp; **🎓 ÉCOLE NATIONALE D'INFORMATIQUE (ENI)**
 
-  <section>
-    <h2>Projets</h2>
-    <div class="projects">
-      <div class="box proj y">
-        <h3>Tikeko-App</h3><p>Application mobile de réservation de tickets avec QR Code pour l’ENS Fianarantsoa : authentification, réservation, paiement et back-office complet.</p>
-        <div class="row"><a class="btn p" href="https://tikeko-app-ens.netlify.app/">Voir le projet</a></div>
-      </div>
-      <div class="box proj p">
-        <h3>My Show App</h3><p>Application mobile Android &amp; iOS de réservation de billets pour concerts, spectacles et événements, avec billets numériques.</p>
-        <div class="row"><a class="btn y" href="https://play.google.com/store/apps/details?id=my.show.com&amp;hl=fr">Google Play</a><a class="btn b" href="https://apps.apple.com/fr/app/my-show-app/id6761007454">App Store</a></div>
-      </div>
-      <div class="box proj b">
-        <h3>Designiko</h3><p>Outil pour développeurs front-end : trouver une couleur primary et des fonts modernes en temps réel, avec maquette mobile.</p>
-        <div class="row"><a class="btn y" href="https://designiko.vercel.app/">Voir le projet</a></div>
-      </div>
-      <div class="box proj g">
-        <h3>Teranova</h3><p>Application développée en 24h au Webcup Madagascar, pensée pour répondre aux besoins des habitants de la ville Teranova.</p>
-        <div class="row"><a class="btn y" href="https://devenift.madagascar.webcup.hodi.cloud/">Voir le projet</a></div>
-      </div>
-      <div class="box proj v">
-        <h3>Application Web Vétérinaire</h3><p>Plateforme de gestion vétérinaire : suivi des animaux, dossiers médicaux et administratifs, recherche et export. Next.js et TypeScript.</p>
-      </div>
-      <div class="box proj r">
-        <h3>The-EndPage</h3><p>Plateforme web de vote interactif qui met en avant les meilleures créations et fait découvrir de nouveaux talents.</p>
-      </div>
-      <div class="box proj y">
-        <h3>Fanorona</h3><p>Jeu traditionnel malgache en version web interactive, avec animations et logique stratégique fidèle au jeu original.</p>
-        <div class="row"><a class="btn p" href="https://fanoronasteph.vercel.app/jouer">Jouer</a></div>
-      </div>
-      <div class="box proj p">
-        <h3>Crediko</h3><p>Application mobile Flutter qui scanne les cartes de recharge (Yas, Airtel, Orange) avec Google ML Kit pour simplifier la recharge.</p>
-        <div class="row"><a class="btn y" href="https://scan-crediko.vercel.app/">Voir le projet</a></div>
-      </div>
-      <div class="box proj b">
-        <h3>Gestion des Stocks &amp; Livraisons</h3><p>Application web de suivi des stocks, des commandes, des mouvements de stock et des livraisons en temps réel.</p>
-      </div>
-      <div class="box proj g">
-        <h3>Gestion des Stagiaires</h3><p>Projet universitaire en Laravel et React : présences, performances et rapports de stage.</p>
-      </div>
-      <div class="box proj v">
-        <h3>Mini Shop</h3><p>Projet universitaire e-commerce : produits, panier et commandes, avec backend FastAPI et documentation Swagger UI.</p>
-      </div>
-    </div>
-  </section>
+[![GitHub](https://img.shields.io/badge/GITHUB-stephdev35mg-FFDE59?style=for-the-badge&logo=github&logoColor=000&labelColor=000)](https://github.com/stephdev35mg)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-steph--gosinary-6BB8FF?style=for-the-badge&logo=linkedin&logoColor=000&labelColor=000)](https://www.linkedin.com/in/steph-gosinary/)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-stephgosinary.vercel.app-FF90E8?style=for-the-badge&logo=vercel&logoColor=000&labelColor=000)](https://stephgosinary.vercel.app/)
 
-  <section>
-    <div class="box cta">
-      <h2>Parlons du prochain build</h2>
-      <p><b>Ouvert aux équipes sérieuses, aux produits ambitieux et au travail d’ingénierie utile.</b></p>
-      <div class="row" style="justify-content:center">
-        <a class="btn y" href="https://github.com/stephdev35mg">GitHub</a>
-        <a class="btn p" href="http://stephgosinary.vercel.app/">Website</a>
-      </div>
-    </div>
-  </section>
-
-  <footer>© Stéphanot Gosinary Nomenjanahary · stephdev35mg</footer>
 </div>
-</body>
-</html>
+
+---
+
+## 🟨 À PROPOS
+
+> **« CODE FOR PASSION »**
+>
+> Développeur **Full Stack JS** pour le web et le mobile. Je construis des interfaces nettes, des API solides et des apps mobiles qui marchent. J'apprends le **DevOps** et je partage mon travail en public.
+
+---
+
+## 🟪 STACK TECHNIQUE
+
+### ⌨️ LANGAGES
+
+<table>
+<tr>
+<td align="center" width="120"><img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/javascript/default.svg" width="48" height="48" alt="JavaScript" /><br /><b>JAVASCRIPT</b></td>
+<td align="center" width="120"><img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/typescript/default.svg" width="48" height="48" alt="TypeScript" /><br /><b>TYPESCRIPT</b></td>
+<td align="center" width="120"><img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/dart/default.svg" width="48" height="48" alt="Dart" /><br /><b>DART</b></td>
+<td align="center" width="120"><img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/css/default.svg" width="48" height="48" alt="CSS" /><br /><b>CSS</b></td>
+<td align="center" width="120"><img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/html5/default.svg" width="48" height="48" alt="HTML" /><br /><b>HTML</b></td>
+</tr>
+</table>
+
+### 🧱 FRAMEWORKS & OUTILS
+
+<table>
+<tr>
+<td align="center" width="120"><img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/react/default.svg" width="48" height="48" alt="React" /><br /><b>REACT</b></td>
+<td align="center" width="120"><img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/nestjs/default.svg" width="48" height="48" alt="NestJS" /><br /><b>NESTJS</b></td>
+<td align="center" width="120"><img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/nextjs/default.svg" width="48" height="48" alt="Next.js" /><br /><b>NEXT.JS</b></td>
+<td align="center" width="120"><img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/expo/default.svg" width="48" height="48" alt="Expo" /><br /><b>EXPO</b></td>
+<td align="center" width="120"><img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/storybook/default.svg" width="48" height="48" alt="Storybook" /><br /><b>STORYBOOK</b></td>
+</tr>
+</table>
+
+### ☁️ DEVOPS & CLOUD
+
+<table>
+<tr>
+<td align="center" width="120"><img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/google-cloud/default.svg" width="48" height="48" alt="GCP" /><br /><b>GCP</b></td>
+<td align="center" width="120"><img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/github/default.svg" width="48" height="48" alt="GitHub" /><br /><b>GITHUB</b></td>
+<td align="center" width="120"><img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/vercel/default.svg" width="48" height="48" alt="Vercel" /><br /><b>VERCEL</b></td>
+</tr>
+</table>
+
+---
+
+## 🟦 PREUVES EN CHIFFRES
+
+<table width="100%">
+<tr>
+<th align="center">📦 REPOS</th>
+<th align="center">⭐ STARS</th>
+<th align="center">🔥 CONTRIBUTIONS</th>
+<th align="center">👥 FOLLOWERS</th>
+<th align="center">📅 JOURS ACTIFS</th>
+</tr>
+<tr>
+<td align="center"><h2>9</h2></td>
+<td align="center"><h2>1</h2></td>
+<td align="center"><h2>78</h2></td>
+<td align="center"><h2>4</h2></td>
+<td align="center"><h2>21</h2></td>
+</tr>
+</table>
+
+---
+
+## 🟥 PROJETS
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+
+### 🎟️ TIKEKO-APP
+Application mobile de réservation de tickets avec QR Code pour l'ENS Fianarantsoa : authentification, paiement et back-office complet.
+
+**[VOIR LE PROJET →](https://tikeko-app-ens.netlify.app/)**
+
+</td>
+<td width="50%" valign="top">
+
+### 🎭 MY SHOW APP
+Application mobile Android & iOS de réservation de billets pour concerts, spectacles et événements.
+
+**[GOOGLE PLAY →](https://play.google.com/store/apps/details?id=my.show.com&hl=fr)** · **[APP STORE →](https://apps.apple.com/fr/app/my-show-app/id6761007454)**
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🎨 DESIGNIKO
+Outil pour développeurs front-end : trouver une couleur primary et des fonts modernes en temps réel, avec maquette mobile.
+
+**[VOIR LE PROJET →](https://designiko.vercel.app/)**
+
+</td>
+<td width="50%" valign="top">
+
+### 🌍 TERANOVA
+Application développée en 24h au Webcup Madagascar pour répondre aux besoins des habitants.
+
+**[VOIR LE PROJET →](https://devenift.madagascar.webcup.hodi.cloud/)**
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🐾 APPLICATION WEB VÉTÉRINAIRE
+Gestion des animaux, dossiers médicaux et administratifs, recherche et export. Next.js et TypeScript.
+
+</td>
+<td width="50%" valign="top">
+
+### 🗳️ THE-ENDPAGE
+Plateforme web de vote interactif pour mettre en avant les meilleures créations et découvrir de nouveaux talents.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🎲 FANORONA
+Jeu traditionnel malgache en version web interactive, avec animations et logique stratégique.
+
+**[JOUER →](https://fanoronasteph.vercel.app/jouer)**
+
+</td>
+<td width="50%" valign="top">
+
+### 📷 CREDIKO
+Application mobile Flutter qui scanne les cartes de recharge (Yas, Airtel, Orange) avec Google ML Kit.
+
+**[VOIR LE PROJET →](https://scan-crediko.vercel.app/)**
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 📦 GESTION DES STOCKS & LIVRAISONS
+Application web de suivi des stocks, commandes et livraisons en temps réel.
+
+</td>
+<td width="50%" valign="top">
+
+### 🎓 PROJETS UNIVERSITAIRES
+**Gestion des Stagiaires** : Laravel et React.
+**Mini Shop** : e-commerce avec FastAPI et Swagger UI.
+
+</td>
+</tr>
+</table>
+
+---
+
+<div align="center">
+
+## 🤝 PARLONS DU PROCHAIN BUILD
+
+**Ouvert aux équipes sérieuses, aux produits ambitieux et au travail d'ingénierie utile.**
+
+[![GitHub](https://img.shields.io/badge/GITHUB-OUVRIR-FFDE59?style=for-the-badge&logo=github&logoColor=000&labelColor=000)](https://github.com/stephdev35mg)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-ME_CONTACTER-6BB8FF?style=for-the-badge&logo=linkedin&logoColor=000&labelColor=000)](https://www.linkedin.com/in/steph-gosinary/)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-VISITER-FF90E8?style=for-the-badge&logo=vercel&logoColor=000&labelColor=000)](https://stephgosinary.vercel.app/)
+
+</div>
