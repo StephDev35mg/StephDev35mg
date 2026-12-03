@@ -1,167 +1,103 @@
-<div align="center">
+SG
 
-<img src="https://avatars.githubusercontent.com/u/210004790?u=0695cecac3ee7cb5913a552616e69b4b34dd02e6&v=4" width="180" alt="Avatar GitHub de Stéphanot" />
+Building in public
 
-# ⚡ GOSINARY NOMENJANAHARY STÉPHANOT ⚡
+# Stéphanot Gosinary N.
 
-![Role](https://img.shields.io/badge/FRONTEND_%2F_FULL--STACK_ENGINEER-FFDE59?style=for-the-badge&labelColor=000000&color=FFDE59&logoColor=000)
-![Passion](https://img.shields.io/badge/CODE_FOR_PASSION-FF90E8?style=for-the-badge&labelColor=000000&color=FF90E8)
-![Public](https://img.shields.io/badge/BUILDING_IN_PUBLIC-23A094?style=for-the-badge&labelColor=000000&color=23A094)
+**Frontend / Full-Stack Engineer** · Tanambao, Madagascar · École Nationale d’Informatique
 
-**📍 TANAMBAO, MADAGASCAR** &nbsp;|&nbsp; **🎓 ÉCOLE NATIONALE D'INFORMATIQUE (ENI)**
+[GitHub](https://github.com/stephdev35mg) [Website](http://stephgosinary.vercel.app/)
 
-[![GitHub](https://img.shields.io/badge/GITHUB-stephdev35mg-FFDE59?style=for-the-badge&logo=github&logoColor=000&labelColor=000)](https://github.com/stephdev35mg)
-[![Website](https://img.shields.io/badge/WEBSITE-stephgosinary.vercel.app-FF90E8?style=for-the-badge&logo=vercel&logoColor=000&labelColor=000)](http://stephgosinary.vercel.app/)
+« CODE FOR PASSION » — Je construis des interfaces nettes, des API solides et des apps mobiles qui marchent. J’apprends le DevOps et je partage mon travail en public.
 
-</div>
+## Stack
 
----
+### Langages
 
-## 🟨 À PROPOS
+TypeScriptJavaScriptDartCSSHTML
 
-> **« CODE FOR PASSION »**
->
-> Développeur **Frontend / Full-Stack** : j'aime construire des interfaces nettes, des API solides et des apps mobiles qui marchent vraiment. Je déploie, j'apprends le **DevOps** et je partage mon travail en public.
+### Frameworks
 
----
+NestJSReact NativeExpo
 
-## 🟪 STACK TECHNIQUE
+### DevOps & Cloud
 
-### ⌨️ LANGAGES
+DevOpsGCPVercel
 
-![TypeScript](https://img.shields.io/badge/TYPESCRIPT-FFDE59?style=for-the-badge&logo=typescript&logoColor=000&labelColor=000)
-![JavaScript](https://img.shields.io/badge/JAVASCRIPT-FF90E8?style=for-the-badge&logo=javascript&logoColor=000&labelColor=000)
-![Dart](https://img.shields.io/badge/DART-A388EE?style=for-the-badge&logo=dart&logoColor=000&labelColor=000)
-![CSS](https://img.shields.io/badge/CSS-23A094?style=for-the-badge&logo=css3&logoColor=000&labelColor=000)
-![HTML](https://img.shields.io/badge/HTML-FF6B6B?style=for-the-badge&logo=html5&logoColor=000&labelColor=000)
+## Preuves
 
-### 🧱 FRAMEWORKS
+**9**Repos
 
-![NestJS](https://img.shields.io/badge/NESTJS-FF6B6B?style=for-the-badge&logo=nestjs&logoColor=000&labelColor=000)
-![React Native](https://img.shields.io/badge/REACT_NATIVE-FFDE59?style=for-the-badge&logo=react&logoColor=000&labelColor=000)
-![Expo](https://img.shields.io/badge/EXPO-A388EE?style=for-the-badge&logo=expo&logoColor=000&labelColor=000)
+**1**Star
 
-### ☁️ DEVOPS & CLOUD
+**78**Contributions
 
-![DevOps](https://img.shields.io/badge/DEVOPS-23A094?style=for-the-badge&logo=githubactions&logoColor=000&labelColor=000)
-![GCP](https://img.shields.io/badge/GCP-FF90E8?style=for-the-badge&logo=googlecloud&logoColor=000&labelColor=000)
-![Vercel](https://img.shields.io/badge/VERCEL-FFDE59?style=for-the-badge&logo=vercel&logoColor=000&labelColor=000)
+**4**Followers
 
-<table width="100%">
-<tr>
-<th align="center">TYPESCRIPT</th>
-<th align="center">CSS</th>
-<th align="center">JAVASCRIPT</th>
-<th align="center">DART</th>
-</tr>
-<tr>
-<td align="center"><h3>93%</h3></td>
-<td align="center"><h3>3%</h3></td>
-<td align="center"><h3>2%</h3></td>
-<td align="center"><h3>2%</h3></td>
-</tr>
-</table>
+**21**Jours actifs
 
-<sub>Répartition du code public sur GitHub.</sub>
+## Projets
 
----
+### Tikeko-App
 
-## 🟦 PREUVES EN CHIFFRES
+Application mobile de réservation de tickets avec QR Code pour l’ENS Fianarantsoa : authentification, réservation, paiement et back-office complet.
 
-<table width="100%">
-<tr>
-<th align="center">📦 REPOS</th>
-<th align="center">⭐ STARS</th>
-<th align="center">🔥 CONTRIBUTIONS</th>
-<th align="center">👥 FOLLOWERS</th>
-<th align="center">📅 JOURS ACTIFS</th>
-</tr>
-<tr>
-<td align="center"><h2>9</h2></td>
-<td align="center"><h2>1</h2></td>
-<td align="center"><h2>78</h2></td>
-<td align="center"><h2>4</h2></td>
-<td align="center"><h2>21</h2></td>
-</tr>
-</table>
+[Voir le projet](https://tikeko-app-ens.netlify.app/)
 
----
+### My Show App
 
-## 🟥 PROJETS SÉLECTIONNÉS
+Application mobile Android & iOS de réservation de billets pour concerts, spectacles et événements, avec billets numériques.
 
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
+[Google Play](https://play.google.com/store/apps/details?id=my.show.com&hl=fr)[App Store](https://apps.apple.com/fr/app/my-show-app/id6761007454)
 
-### 📱 [SCAN-CREDIKO-APP](https://github.com/StephDev35mg/scan-crediko-app)
+### Designiko
 
-Application mobile pour scanner une carte de crédit.
+Outil pour développeurs front-end : trouver une couleur primary et des fonts modernes en temps réel, avec maquette mobile.
 
-![TS](https://img.shields.io/badge/TYPESCRIPT-FFDE59?style=flat-square&labelColor=000) ![Stars](https://img.shields.io/badge/⭐_1-FF90E8?style=flat-square&labelColor=000)
+[Voir le projet](https://designiko.vercel.app/)
 
-**[LIRE LE REPO →](https://github.com/StephDev35mg/scan-crediko-app)**
+### Teranova
 
-</td>
-<td width="50%" valign="top">
+Application développée en 24h au Webcup Madagascar, pensée pour répondre aux besoins des habitants de la ville Teranova.
 
-### 🎯 [DART_AVANCEE](https://github.com/StephDev35mg/dart_avancee)
+[Voir le projet](https://devenift.madagascar.webcup.hodi.cloud/)
 
-Application CLI de gestion de tâches en Dart pur (sans Flutter).
+### Application Web Vétérinaire
 
-![Dart](https://img.shields.io/badge/DART-A388EE?style=flat-square&labelColor=000)
+Plateforme de gestion vétérinaire : suivi des animaux, dossiers médicaux et administratifs, recherche et export. Next.js et TypeScript.
 
-**[LIRE LE REPO →](https://github.com/StephDev35mg/dart_avancee)**
+### The-EndPage
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+Plateforme web de vote interactif qui met en avant les meilleures créations et fait découvrir de nouveaux talents.
 
-### 💧 [FRONT-YOUTH-COMPUTING-2026](https://github.com/StephDev35mg/front-youth-computing-2026)
+### Fanorona
 
-Projet eau et électricité pour les habitants de Fianarantsoa.
+Jeu traditionnel malgache en version web interactive, avec animations et logique stratégique fidèle au jeu original.
 
-![TS](https://img.shields.io/badge/TYPESCRIPT-FFDE59?style=flat-square&labelColor=000)
+[Jouer](https://fanoronasteph.vercel.app/jouer)
 
-**[LIRE LE REPO →](https://github.com/StephDev35mg/front-youth-computing-2026)**
+### Crediko
 
-</td>
-<td width="50%" valign="top">
+Application mobile Flutter qui scanne les cartes de recharge (Yas, Airtel, Orange) avec Google ML Kit pour simplifier la recharge.
 
-### 🚀 [TEST-DEPLOY](https://github.com/StephDev35mg/test-deploy)
+[Voir le projet](https://scan-crediko.vercel.app/)
 
-Apprentissage du DevOps : déploiement et CI/CD.
+### Gestion des Stocks & Livraisons
 
-![CSS](https://img.shields.io/badge/CSS-23A094?style=flat-square&labelColor=000)
+Application web de suivi des stocks, des commandes, des mouvements de stock et des livraisons en temps réel.
 
-**[LIRE LE REPO →](https://github.com/StephDev35mg/test-deploy)**
+### Gestion des Stagiaires
 
-</td>
-</tr>
-</table>
+Projet universitaire en Laravel et React : présences, performances et rapports de stage.
 
----
+### Mini Shop
 
-## 🟩 RÉGULARITÉ
+Projet universitaire e-commerce : produits, panier et commandes, avec backend FastAPI et documentation Swagger UI.
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=stephdev35mg&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F210004790%3Fu%3D0695cecac3ee7cb5913a552616e69b4b34dd02e6%26v%3D4&v=recruiter-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=stephdev35mg&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F210004790%3Fu%3D0695cecac3ee7cb5913a552616e69b4b34dd02e6%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Activité de contribution" />
-</picture>
-</p>
+## Parlons du prochain build
 
----
+**Ouvert aux équipes sérieuses, aux produits ambitieux et au travail d’ingénierie utile.**
 
-<div align="center">
+[GitHub](https://github.com/stephdev35mg) [Website](http://stephgosinary.vercel.app/)
 
-## 🤝 PARLONS DU PROCHAIN BUILD
-
-**Ouvert aux équipes sérieuses, aux produits ambitieux et au travail d'ingénierie utile.**
-
-[![GitHub](https://img.shields.io/badge/GITHUB-OUVRIR-FFDE59?style=for-the-badge&logo=github&logoColor=000&labelColor=000)](https://github.com/stephdev35mg)
-[![Website](https://img.shields.io/badge/WEBSITE-VISITER-FF90E8?style=for-the-badge&logo=vercel&logoColor=000&labelColor=000)](http://stephgosinary.vercel.app/)
-
-<sub>Profil généré avec <a href="https://www.gitskins.com/readme-generator">GitSkins</a>, puis restylé en néo-brutalisme.</sub>
-
-</div>
+© Stéphanot Gosinary Nomenjanahary · stephdev35mg
