@@ -1,14 +1,13 @@
 <div align="center">
 
-<img src="https://avatars.githubusercontent.com/u/210004790?u=0695cecac3ee7cb5913a552616e69b4b34dd02e6&v=4" width="180" alt="Avatar GitHub de Stéphanot" />
+<table>
+<tr>
+<td valign="middle"><img src="https://avatars.githubusercontent.com/u/210004790?u=0695cecac3ee7cb5913a552616e69b4b34dd02e6&v=4" width="170" alt="Avatar de Stéphanot" /></td>
+<td valign="middle"><img src="assets/banner.svg" width="720" alt="Stéphanot Gosinary, Full Stack JS Developer" /></td>
+</tr>
+</table>
 
-# ⚡ GOSINARY NOMENJANAHARY STÉPHANOT ⚡
-
-![Role](https://img.shields.io/badge/FULL_STACK_JS_DEVELOPER-FFDE59?style=for-the-badge&labelColor=000000)
-![UI/UX](https://img.shields.io/badge/UI%2FUX_DESIGNER-FF90E8?style=for-the-badge&labelColor=000000)
-![Public](https://img.shields.io/badge/BUILDING_IN_PUBLIC-23A094?style=for-the-badge&labelColor=000000)
-
-**📍 TANAMBAO, MADAGASCAR** &nbsp;|&nbsp; **🎓 ÉCOLE NATIONALE D'INFORMATIQUE (ENI)**
+**GOSINARY NOMENJANAHARY STÉPHANOT** · 📍 TANAMBAO, MADAGASCAR · 🎓 ÉCOLE NATIONALE D'INFORMATIQUE (ENI)
 
 [![GitHub](https://img.shields.io/badge/GITHUB-stephdev35mg-FFDE59?style=for-the-badge&logo=github&logoColor=000&labelColor=000)](https://github.com/stephdev35mg)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-steph--gosinary-6BB8FF?style=for-the-badge&logo=linkedin&logoColor=000&labelColor=000)](https://www.linkedin.com/in/steph-gosinary/)
@@ -16,19 +15,13 @@
 
 </div>
 
----
+<img src="assets/h-about.svg" alt="À propos" />
 
-## 🟨 À PROPOS
+<img src="assets/about.svg" width="100%" alt="Code for passion" />
 
-> **« CODE FOR PASSION »**
->
-> Développeur **Full Stack JS** pour le web et le mobile. Je construis des interfaces nettes, des API solides et des apps mobiles qui marchent. J'apprends le **DevOps** et je partage mon travail en public.
+<img src="assets/h-stack.svg" alt="Stack technique" />
 
----
-
-## 🟪 STACK TECHNIQUE
-
-### ⌨️ LANGAGES
+<img src="assets/s-lang.svg" alt="Langages" />
 
 <table>
 <tr>
@@ -40,7 +33,7 @@
 </tr>
 </table>
 
-### 🧱 FRAMEWORKS & OUTILS
+<img src="assets/s-frame.svg" alt="Frameworks et outils" />
 
 <table>
 <tr>
@@ -52,7 +45,7 @@
 </tr>
 </table>
 
-### ☁️ DEVOPS & CLOUD
+<img src="assets/s-devops.svg" alt="DevOps et Cloud" />
 
 <table>
 <tr>
@@ -62,122 +55,38 @@
 </tr>
 </table>
 
----
+<img src="assets/h-proof.svg" alt="Preuves en chiffres" />
 
-## 🟦 PREUVES EN CHIFFRES
+<img src="assets/stats.svg" width="100%" alt="9 repos, 1 star, 78 contributions, 4 followers, 21 jours actifs" />
 
-<table width="100%">
-<tr>
-<th align="center">📦 REPOS</th>
-<th align="center">⭐ STARS</th>
-<th align="center">🔥 CONTRIBUTIONS</th>
-<th align="center">👥 FOLLOWERS</th>
-<th align="center">📅 JOURS ACTIFS</th>
-</tr>
-<tr>
-<td align="center"><h2>9</h2></td>
-<td align="center"><h2>1</h2></td>
-<td align="center"><h2>78</h2></td>
-<td align="center"><h2>4</h2></td>
-<td align="center"><h2>21</h2></td>
-</tr>
-</table>
-
----
-
-## 🟥 PROJETS
+<img src="assets/h-projects.svg" alt="Projets" />
 
 <table width="100%">
 <tr>
-<td width="50%" valign="top">
-
-### 🎟️ TIKEKO-APP
-Application mobile de réservation de tickets avec QR Code pour l'ENS Fianarantsoa : authentification, paiement et back-office complet.
-
-**[VOIR LE PROJET →](https://tikeko-app-ens.netlify.app/)**
-
-</td>
-<td width="50%" valign="top">
-
-### 🎭 MY SHOW APP
-Application mobile Android & iOS de réservation de billets pour concerts, spectacles et événements.
-
-**[GOOGLE PLAY →](https://play.google.com/store/apps/details?id=my.show.com&hl=fr)** · **[APP STORE →](https://apps.apple.com/fr/app/my-show-app/id6761007454)**
-
-</td>
+<td width="50%" valign="top"><img src="assets/p-tikeko.svg" width="100%" alt="Tikeko-App" /><br /><b><a href="https://tikeko-app-ens.netlify.app/">VOIR LE PROJET →</a></b></td>
+<td width="50%" valign="top"><img src="assets/p-myshow.svg" width="100%" alt="My Show App" /><br /><b><a href="https://play.google.com/store/apps/details?id=my.show.com&hl=fr">GOOGLE PLAY →</a> · <a href="https://apps.apple.com/fr/app/my-show-app/id6761007454">APP STORE →</a></b></td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-
-### 🎨 DESIGNIKO
-Outil pour développeurs front-end : trouver une couleur primary et des fonts modernes en temps réel, avec maquette mobile.
-
-**[VOIR LE PROJET →](https://designiko.vercel.app/)**
-
-</td>
-<td width="50%" valign="top">
-
-### 🌍 TERANOVA
-Application développée en 24h au Webcup Madagascar pour répondre aux besoins des habitants.
-
-**[VOIR LE PROJET →](https://devenift.madagascar.webcup.hodi.cloud/)**
-
-</td>
+<td width="50%" valign="top"><img src="assets/p-designiko.svg" width="100%" alt="Designiko" /><br /><b><a href="https://designiko.vercel.app/">VOIR LE PROJET →</a></b></td>
+<td width="50%" valign="top"><img src="assets/p-teranova.svg" width="100%" alt="Teranova" /><br /><b><a href="https://devenift.madagascar.webcup.hodi.cloud/">VOIR LE PROJET →</a></b></td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-
-### 🐾 APPLICATION WEB VÉTÉRINAIRE
-Gestion des animaux, dossiers médicaux et administratifs, recherche et export. Next.js et TypeScript.
-
-</td>
-<td width="50%" valign="top">
-
-### 🗳️ THE-ENDPAGE
-Plateforme web de vote interactif pour mettre en avant les meilleures créations et découvrir de nouveaux talents.
-
-</td>
+<td width="50%" valign="top"><img src="assets/p-veto.svg" width="100%" alt="Application Web Vétérinaire" /></td>
+<td width="50%" valign="top"><img src="assets/p-endpage.svg" width="100%" alt="The-EndPage" /></td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-
-### 🎲 FANORONA
-Jeu traditionnel malgache en version web interactive, avec animations et logique stratégique.
-
-**[JOUER →](https://fanoronasteph.vercel.app/jouer)**
-
-</td>
-<td width="50%" valign="top">
-
-### 📷 CREDIKO
-Application mobile Flutter qui scanne les cartes de recharge (Yas, Airtel, Orange) avec Google ML Kit.
-
-**[VOIR LE PROJET →](https://scan-crediko.vercel.app/)**
-
-</td>
+<td width="50%" valign="top"><img src="assets/p-fanorona.svg" width="100%" alt="Fanorona" /><br /><b><a href="https://fanoronasteph.vercel.app/jouer">JOUER →</a></b></td>
+<td width="50%" valign="top"><img src="assets/p-crediko.svg" width="100%" alt="Crediko" /><br /><b><a href="https://scan-crediko.vercel.app/">VOIR LE PROJET →</a></b></td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-
-### 📦 GESTION DES STOCKS & LIVRAISONS
-Application web de suivi des stocks, commandes et livraisons en temps réel.
-
-</td>
-<td width="50%" valign="top">
-
-### 🎓 PROJETS UNIVERSITAIRES
-**Gestion des Stagiaires** : Laravel et React.
-**Mini Shop** : e-commerce avec FastAPI et Swagger UI.
-
-</td>
+<td width="50%" valign="top"><img src="assets/p-stocks.svg" width="100%" alt="Gestion des stocks et livraisons" /></td>
+<td width="50%" valign="top"><img src="assets/p-univ.svg" width="100%" alt="Projets universitaires" /></td>
 </tr>
 </table>
-
----
 
 <div align="center">
 
-## 🤝 PARLONS DU PROCHAIN BUILD
+<img src="assets/h-contact.svg" alt="Parlons du prochain build" />
 
 **Ouvert aux équipes sérieuses, aux produits ambitieux et au travail d'ingénierie utile.**
 
